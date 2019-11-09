@@ -1,4 +1,4 @@
-### You can test application at http://surls.pythonanywhere.com/
+#  You can test application at http://surls.pythonanywhere.com/
 
 ## API INFORMATION
 
@@ -53,34 +53,34 @@ The answer you get:
 
 Let's install using Linux as an example. Open bash console
 
-# First, update the list of packages and install the necessary packages:
+### First, update the list of packages and install the necessary packages:
 $ sudo apt update
 $ sudo apt install software-properties-common
 
-# Next, add the deadsnakes repository to the list of package sources:
+### Next, add the deadsnakes repository to the list of package sources:
 $ sudo add-apt-repository ppa: deadsnakes / ppa
 
-# Install Python 3.7 with the following command:
+### Install Python 3.7 with the following command:
 $ sudo apt install python3.7
 
-# Clone repository 	
+### Clone repository 	
 $ sudo apt install git 
 $ git clone https://github.com/krivosheeverik/UrlsShortener
 
-# Set virtual environment
+### Set virtual environment
 $ sudo apt install python3-pip
 $ pip3 install virtualenv virtualenvwrapper
 $ mkvirtualenv myenv  
 
 _The following steps must be completed with the virtual environment activated._
 
-# Install Django
+### Install Django
 (myenv) ~ $ pip3 install Django==2.2.4 
 
-# Install Django REST framework
+### Install Django REST framework
 (myenv) ~ $ pip3 install djangorestframework 
 
-# Generate SECRET_KEY
+### Generate SECRET_KEY
 Write to bash:
 (myenv) ~ $ python3 
 
@@ -94,7 +94,7 @@ You got a key:
 
 Put your key in the variable SECRET_KEY in 'UrlsShortener\UrlsShortener\UrlsShortener\settings.py'
 
-# Last settings 
+### Last settings 
 Go to  'UrlsShortener\UrlsShortener\main\view.py'
 change the variable DOMAIN_NAME to your website address, for example 'http://127.0.0.1:8000/'. 
 
